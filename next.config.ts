@@ -7,6 +7,10 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   images: { unoptimized: true },
   pageExtensions: ["ts", "tsx", "md", "mdx"],
+  agentRules: false,
+  experimental: {
+    agentUpgrade: false,
+  },
 };
 
 export default createMDX()(nextConfig);
