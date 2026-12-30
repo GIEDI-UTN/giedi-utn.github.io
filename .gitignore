@@ -1,2 +1,5 @@
 node_modules/
 .vscode/
+.next/
+out/
+next-env.d.ts
