@@ -1,34 +1,12 @@
 {
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "lint": "biome check src",
-    "typecheck": "next typegen && tsc --noEmit",
-    "test": "vitest run"
+    "dev": "tailwindcss -i ./src/input.css -o ./src/output.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./src/output.css --minify"
   },
   "dependencies": {
-    "@mdx-js/loader": "^3.2.0",
-    "@mdx-js/react": "^3.2.0",
-    "@next/mdx": "^16.5.3",
     "@tailwindcss/cli": "^4.1.4",
     "jquery": "^3.7.1",
     "mathjax": "^3.2.2",
-    "next": "^16.5.3",
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1"
-  },
-  "type": "module",
-  "private": true,
-  "devDependencies": {
-    "@biomejs/biome": "^2.6.12",
-    "@tailwindcss/postcss": "^4.3.5",
-    "@types/mdx": "^2.0.14",
-    "@types/node": "^24.19.5",
-    "@types/react": "^19.3.4",
-    "@types/react-dom": "^19.3.0",
-    "postcss": "^8.5.35",
-    "tailwindcss": "^4.3.5",
-    "typescript": "^7.1.2",
-    "vitest": "^5.1.2"
+    "tailwindcss": "^4.1.4"
   }
 }
